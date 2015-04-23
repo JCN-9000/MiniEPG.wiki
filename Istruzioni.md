@@ -13,9 +13,9 @@
 - Aprire una Finestra Terminale dalla Cartella MiniEPG:  
     Dovrebbe esser possibile fare 'Apri Finestra Terminale qui'
 
-- oppure Andare nella cartella : alcuni comandi che potete provare :
+- oppure andare nella cartella : alcuni comandi che potete provare :  
     `$  cd MiniEPG`  
-    `$  cd Desktop/MiniEPG  `  
+    `$  cd Desktop/MiniEPG`  
 
 - verificate di essere nella cartella giusta: dando il comando  
 `    $ ls -l  `  
