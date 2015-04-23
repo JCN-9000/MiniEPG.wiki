@@ -36,4 +36,4 @@
 `	-rw-r--r-- 1 user users 104457 Apr 19 18:11 epg.v2.sqlite.zip`
 
 - Copiate il file zip su un web server.  
-      $ cp epg.v2.sqlite.zip /var/www
+`      $ cp epg.v2.sqlite.zip /var/www`
