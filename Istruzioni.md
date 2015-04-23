@@ -21,10 +21,10 @@
 `    $ ls -l  `  
   deve venire fuori una lista simile a questa:  
   
-`    -rw-r--r-- 1 avi avi  815 Apr 22 22:26 Istruzioni.txt  `  
-`    -rw-r--r-- 1 avi avi 2561 Apr 19 18:39 MiniEPG.py  `  
-`    -rw-r--r-- 1 avi avi 1938 Apr 19 18:39 MiniEPG.sh  `  
-`    -rw-r--r-- 1 avi avi 7428 Apr 19 18:39 xml2json.py  `  
+`    -rw-r--r-- 1 user users 815 Apr 22 22:26 Istruzioni.txt  `  
+`    -rw-r--r-- 1 user users 2561 Apr 19 18:39 MiniEPG.py  `  
+`    -rw-r--r-- 1 user users 1938 Apr 19 18:39 MiniEPG.sh  `  
+`    -rw-r--r-- 1 user users 7428 Apr 19 18:39 xml2json.py  `  
 
 - a questo punto date il comando    
 `    $  bash MiniEPG.sh  `  
@@ -33,6 +33,7 @@
 - Quando ha finito i files saranno molti di più, quello importante però è   
 `    $  ls -l epg.v2.sqlite.zip`  
   
-`	-rw-r--r-- 1 avi avi 104457 Apr 19 18:11 epg.v2.sqlite.zip`
+`	-rw-r--r-- 1 user users 104457 Apr 19 18:11 epg.v2.sqlite.zip`
 
-
+- Copiate il file zip su un web server.  
+      $ cp epg.v2.sqlite.zip /var/www
