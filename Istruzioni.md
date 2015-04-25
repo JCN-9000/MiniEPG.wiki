@@ -37,3 +37,11 @@
 
 - Copiate il file zip su un web server.  
 `      $ cp epg.v2.sqlite.zip /var/www`
+
+Sul Blobbox cambia le impostazioni per scaricare il file .zip:
+* Premi il taso 'Chiave Inglese' sul telecommando
+* Seleziona Utenti Esperti, Rete, EPG
+* Deseleziona 'Utiliza l'indirizzo predefinito'
+* Inserisci l'url del zip file sul vostro server web 
+* Premi il tasto rosso per salvare
+* Riavviare il blobbox (tasto standby)
