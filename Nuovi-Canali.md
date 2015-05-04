@@ -6,9 +6,11 @@ Occorre inizialmente recuperare dalla BB le informazioni:
 
 e poi inserire nel DB il nuovo canale:
 
+    $ unzip epg.v2.sqlite.zip
     $ sqlite3 epg.v2.sqlite
     sqlite > INSERT INTO channel VALUES(403,'Boing','272.905.145','',40,0,'Europe/Rome',0);
-    .exit
+    sqlite > .exit
+    $ zip -u epg.v2.sqlite.zip epg.v2.sqlite
 
 La sequenza di valori è la seguente:
 - id               integer            ID per il canale
