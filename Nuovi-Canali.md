@@ -13,16 +13,16 @@ e poi inserire nel DB il nuovo canale:
     $ zip -u epg.v2.sqlite.zip epg.v2.sqlite
 
 La sequenza di valori è la seguente:
-- id              : integer           : ID per il canale
-- name            : text              : Nome del canale
-- triplets        : text              : Una o più triplette che la BB usa per gestire i canali
-- twitter         : text              : Breve descritione ?
-- lcn             : integer           : Posizione LCN
-- is_hd           : integer           : Se 1 indica un canale HD
-- timezone        : text              : Fuso orario del canale ?
-- track_changes   : integer           : BOH ??
+- id              : integer           : ID per il canale  
+- name            : text              : Nome del canale  
+- triplets        : text              : Una o più triplette che la BB usa per gestire i canali  
+- twitter         : text              : Breve descritione ?  
+- lcn             : integer           : Posizione LCN  
+- is_hd           : integer           : Se 1 indica un canale HD  
+- timezone        : text              : Fuso orario del canale ?  
+- track_changes   : integer           : BOH ??  
 
-id -- può essere inventato, solo non duplicare con ID già esistenti
-name -- Nome del canale - non so se libero o se deve corrispondere con il nome DTT visto dalla BB
-triplets -- stringa che identifica i canali nella BB
-lcn -- posizione da assegnare al canale. Seguire le impostazioni 'ufficiali' : http://www.dtti.it/lcn/
+id -- può essere inventato, solo non duplicare con ID già esistenti  
+name -- Nome del canale - non so se libero o se deve corrispondere con il nome DTT visto dalla BB  
+triplets -- stringa che identifica i canali nella BB  
+lcn -- posizione da assegnare al canale. Seguire le impostazioni 'ufficiali' : http://www.dtti.it/lcn/  
