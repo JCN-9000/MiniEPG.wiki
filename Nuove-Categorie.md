@@ -1,6 +1,7 @@
-Analogamente ai [Nuovi Canali](Nuovi Canali) è possibile inserire nella BB nuove categorie, anche se le informazioni derivabili dalle EPG non sono estremamente corrette.
+Analogamente ai [[Nuovi Canali|Nuovi Canali]] è possibile inserire nella BB nuove categorie, anche se le informazioni derivabili dalle EPG non sono estremamente corrette.
 
-Nella BB sono disponibili le categorie:
+Nella BB sono disponibili le categorie:  
+
       2  |  News  
       3  |  Intrattenimento  
       4  |  Mondo e tendenze  
