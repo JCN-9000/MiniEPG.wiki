@@ -1,4 +1,4 @@
-Grazie agli ultimi contributi è possibile trovare i palinsesti di nuovi programmi, non previsti nella configurazione originale della BlobBox.
+Grazie agli ultimi contributi: [CutAndPasta](http://www.cutandpasta.it/xmltvita/epg.xml) e [Clouditaly](http://www.clouditaly.tk/) è possibile trovare i palinsesti di nuovi programmi, non previsti nella configurazione originale della BlobBox.
 Per rendere disponibili questi canali occorre inserire nel DB le informazioni per il riconoscimento del nuovo canale.
 Occorre inizialmente recuperare dalla BB le informazioni:
 - Nome Canale
