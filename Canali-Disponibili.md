@@ -33,3 +33,20 @@ Al momento, Telesystem permettendo, sono disponibili:
      56|MTV Music  
     106|France 24 FR  
     403|Boing  
+
+Grazie a [Clouditaly](http://www.clouditaly.tk/) si rendono disponibili:
+
+    401|Giallo  
+    402|TOPcrime  
+    403|Boing  
+    404|Cartoonito  
+    405|Super!  
+    406|LaEFFE  
+    407|TGCOM24  
+    408|DMAX  
+    409|Focus TV  
+    410|Fine Living  
+    411|Marco Polo  
+    412|Nuvolari  
+    413|Alice  
+    414|Leonardo  
