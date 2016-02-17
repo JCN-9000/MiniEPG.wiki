@@ -49,3 +49,7 @@ La sequenza di valori è la seguente:
     INSERT INTO "channel" VALUES(418,'Gazzetta TV','29.514.50','',59,0,'Europe/Rome',0);
     INSERT INTO "channel" VALUES(419,'Rai Scuola','318.2.8564','',146,0,'Europe/Rome',0);
 
+Aggiornare la tabella 'triplet' con le stesse informazioni.
+
+
+
