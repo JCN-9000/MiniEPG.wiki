@@ -6,7 +6,6 @@
   diciamo che la chiamiamo MiniEPG
 
 - Con un browser ( Firefox, Chrome, Safari ) scaricare i file che trovate qui :
-  [Dropbox](https://www.dropbox.com/sh/mc0xesxwuza1eel/AAB_HChSiJ81ATUwlCLIMp_Ja?dl=0), 
   [GitHub](https://github.com/JCN-9000/MiniEPG)
   e salvateli nella cartella MiniEPG
 
@@ -39,7 +38,7 @@
 `      $ cp epg.v2.sqlite.zip /var/www`
 
 Sul Blobbox cambia le impostazioni per scaricare il file .zip:
-* Premi il taso 'Chiave Inglese' sul telecommando
+* Premi il tasto 'Chiave Inglese' sul telecomando
 * Seleziona Utenti Esperti, Rete, EPG
 * Deseleziona 'Utiliza l'indirizzo predefinito'
 * Inserisci l'url del zip file sul vostro server web 
