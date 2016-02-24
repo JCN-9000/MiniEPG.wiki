@@ -40,7 +40,7 @@
 Sul Blobbox cambia le impostazioni per scaricare il file .zip:
 * Premi il tasto 'Chiave Inglese' sul telecomando
 * Seleziona Utenti Esperti, Rete, EPG
-* Deseleziona 'Utiliza l'indirizzo predefinito'
+* Deseleziona 'Utilizza l'indirizzo predefinito'
 * Inserisci l'url del zip file sul vostro server web 
 * Premi il tasto rosso per salvare
 * Riavviare il blobbox (tasto standby)
