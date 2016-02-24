@@ -3,7 +3,7 @@
 - Procurarsi una macchina Linux/MacOS ( Fisica o Virtuale ), che sia in grado di connettersi a Internet.
 
 - Fare login e creare una cartella, possibilmente nella Home Directory o sul Desktop,  
-  diciamo che la chiamiamo MiniEP
+  diciamo che la chiamiamo MiniEPG
 
 - Con un browser ( Firefox, Chrome, Safari ) scaricare i file che trovate qui :
   [Dropbox](https://www.dropbox.com/sh/mc0xesxwuza1eel/AAB_HChSiJ81ATUwlCLIMp_Ja?dl=0), 
